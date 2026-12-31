@@ -699,7 +699,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "gerber/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "../../../Users/jingy/Downloads/esp32_s3_camera.glb",
@@ -903,7 +903,7 @@
         "uuid": "54e17882-f93e-43e1-ab52-322a39a1a277"
       }
     ],
-    "used_designators": "FID1-4",
+    "used_designators": "#PWR48,FID1-4,TP1-4",
     "variants": []
   },
   "sheets": [
