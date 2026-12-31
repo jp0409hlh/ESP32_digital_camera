@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "54e17882-f93e-43e1-ab52-322a39a1a277")
 	(paper "A4")
+	(title_block
+		(title "ESP32 Digital Camera")
+		(date "2026-12-31")
+		(rev "1.0")
+		(company "jp0409hlh")
+	)
 	(lib_symbols
 		(symbol "Battery_Management:MCP73871"
 			(exclude_from_sim no)
@@ -12248,8 +12254,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "029d8ff0-c0a2-4341-bb78-18d27b6bdd68")
-		(property "Reference" "TP3"
-			(at 86.106 89.408 0)
+		(property "Reference" "3V3"
+			(at 85.852 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12261,6 +12267,7 @@
 		)
 		(property "Value" "3V3"
 			(at 86.106 91.186 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12353,7 +12360,7 @@
 		(instances
 			(project "esp32_s3_camera"
 				(path "/54e17882-f93e-43e1-ab52-322a39a1a277"
-					(reference "TP3")
+					(reference "3V3")
 					(unit 1)
 				)
 			)
@@ -14930,8 +14937,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a599691-c291-4f81-9d44-7d51e7018eef")
-		(property "Reference" "TP2"
-			(at 167.386 89.408 0)
+		(property "Reference" "1V2"
+			(at 167.132 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14943,6 +14950,7 @@
 		)
 		(property "Value" "1v2"
 			(at 167.386 91.186 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15035,7 +15043,7 @@
 		(instances
 			(project "esp32_s3_camera"
 				(path "/54e17882-f93e-43e1-ab52-322a39a1a277"
-					(reference "TP2")
+					(reference "1V2")
 					(unit 1)
 				)
 			)
@@ -23026,8 +23034,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4a859b0-bfc5-404f-96fa-11e5afa64bd9")
-		(property "Reference" "TP1"
-			(at 127.254 92.71 0)
+		(property "Reference" "2V8"
+			(at 126.492 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23039,6 +23047,7 @@
 		)
 		(property "Value" "2V8"
 			(at 127.254 94.488 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23131,7 +23140,7 @@
 		(instances
 			(project "esp32_s3_camera"
 				(path "/54e17882-f93e-43e1-ab52-322a39a1a277"
-					(reference "TP1")
+					(reference "2V8")
 					(unit 1)
 				)
 			)
@@ -23584,7 +23593,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_EH_S2B-EH_1x02_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
 			(at 163.83 38.1 0)
 			(hide yes)
 			(show_name no)
